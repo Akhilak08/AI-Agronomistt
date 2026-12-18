@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-agro-50: #f3f8f4;
+  --color-agro-100: #e2efe5;
+  --color-agro-200: #c5dfcb;
+  --color-agro-500: #2b8250;
+  --color-agro-600: #1f6e43;
+  --color-agro-700: #185735;
+  --color-agro-800: #14452b;
+  --color-soil-50: #faf8f3;
+  --color-soil-100: #f3efe4;
+  --color-soil-200: #e5decb;
+  --color-soil-600: #6f6248;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f6f8f4;
+    color: #17231a;
+  }
+}

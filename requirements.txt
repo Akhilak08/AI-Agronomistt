@@ -1,0 +1,29 @@
+# AI Agronomist - Project Dependencies
+# Core Web Backend (FastAPI)
+fastapi==0.168.1
+uvicorn==0.56.0
+pydantic==2.14.4
+python-multipart==0.0.34
+
+# Existing Streamlit UI
+streamlit==1.68.0
+
+# LLM & Google Gemini SDK
+google-genai==3.9.0
+python-dotenv==1.2.4
+
+# RAG, Embeddings & Vector Search
+faiss-cpu==1.16.1
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.27.0
+numpy==2.5.5
+scikit-learn==1.10.0
+scipy==1.18.1
+
+# PDF Document Processing & Image Handling
+pymupdf==2.2
+pillow==13.0.0
+
+# HTTP / Testing Utilities
+requests==2.34.2
